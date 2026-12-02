@@ -99,6 +99,8 @@ The first four rows are the stacks and versions of the experiments PPCS was extr
 
 ## Results
 
+Corrections to recorded runs that do not change a classification are in [`reports/examples/ERRATA.md`](reports/examples/ERRATA.md).
+
 The matrix below is the Node, Django, SQLAlchemy, SQLAlchemy Core, Tortoise, Spring JDBC, Spring transaction, Drizzle, Prisma, Hibernate, jOOQ, Laravel, Active Record, EF Core, and GORM recordings, all on PostgreSQL 18.6 and the same catalog. They are not one execution. The Lucid, MikroORM, and TypeORM columns are the Node run. The Django, SQLAlchemy, SQLAlchemy Core, Tortoise, Spring JDBC, Spring transaction, Drizzle, Prisma, Hibernate, jOOQ, Laravel, Active Record, EF Core, and GORM columns are later runs. The plain JDBC control, the PDO control, the ruby-pg control, the Npgsql control, the pgx control, and the database/sql control are separate runs and are not columns in the matrix.
 
 The Node run is [`reports/examples/2026-10-18T00-11-46Z-95887b/`](reports/examples/2026-10-18T00-11-46Z-95887b/summary.md), PPCS 0.3.0. It produced 122 results: 64 PASS, 40 FAIL, 3 UNSUPPORTED (all three not applicable by design), 1 INCONCLUSIVE, 14 NOT_RUN. Each executed case ran three times, and every repetition agreed. The 87 classifications from the previous recording are unchanged. The 35 new results are MG-02 and MG-03: Lucid and both `pg-control` modes, plus NOT_RUN for MikroORM and TypeORM, which do not implement those cases. A second full run on the same machine reproduced all 122 classifications.
